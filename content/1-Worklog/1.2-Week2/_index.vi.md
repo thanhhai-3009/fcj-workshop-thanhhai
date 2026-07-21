@@ -1,31 +1,31 @@
 ---
-title: "Nh?t k? tu?n 2"
+title: "Nhật ký tuần 2"
 date: 2024-01-01
 weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
 
-# Tu?n 2: L?u tr?, database, b?o m?t v? high availability tr?n AWS
+# Tuần 2: Storage, database, security và high availability trên AWS
 
-| Th?ng tin | Chi ti?t |
+| Thông tin | Chi tiết |
 | --- | --- |
-| Sinh vi?n | Tr?n Thanh H?i - 2280600824 - 22DTHC5 |
-| Th?i gian | 11/05/2026 ??n 17/05/2026 |
-| ??n v? th?c t?p | C?ng ty TNHH Amazon Web Services Vi?t Nam |
+| Sinh viên | Trần Thanh Hải - 2280600824 - 22DTHC5 |
+| Thời gian | 11/05/2026 đến 17/05/2026 |
+| Đơn vị thực tập | Công ty TNHH Amazon Web Services Việt Nam |
 
-## M?c ti?u
+## Mục tiêu
 
-- Ti?p t?c l? tr?nh h?c t?p/th?c t?p theo k? ho?ch ti?n ?? t?ng tu?n.
-- Th?c h?nh c?c d?ch v? AWS v? li?n k?t k?t qu? h?c t?p v?i d? ?n tri?n khai VibeMatch.
+- Tiếp tục lộ trình học tập/thực tập theo kế hoạch tiến độ từng tuần.
+- Thực hành các dịch vụ AWS và liên kết kết quả học tập với dự án triển khai VibeMatch.
 
-## N?i dung ?? th?c hi?n
+## Nội dung đã thực hiện
 
-- T?m hi?u v? th?c h?nh Amazon S3, EBS v? EFS; qu?n l? bucket, upload/download d? li?u v? c?u h?nh quy?n truy c?p.
-- Nghi?n c?u Amazon RDS v? DynamoDB, c?ch kh?i t?o, c?u h?nh v? k?t n?i database tr?n m?i tr??ng cloud.
-- Th?c h?nh IAM Policy, Security Group, Network ACL v? qu?n l? truy c?p t?i nguy?n h? th?ng.
-- T?m hi?u Auto Scaling, Load Balancer v? c?c m? h?nh tri?n khai h? th?ng c? kh? n?ng ch?u l?i cao.
+- Tìm hiểu và thực hành Amazon S3, EBS và EFS, bao gồm quản lý bucket, upload/download dữ liệu và cấu hình quyền truy cập.
+- Tìm hiểu Amazon RDS và DynamoDB, bao gồm khởi tạo database, cấu hình và kết nối cơ sở dữ liệu trên cloud.
+- Thực hành các kiểm soát bảo mật như IAM Policies, Security Groups, Network ACLs và quản lý quyền truy cập tài nguyên hệ thống.
+- Tìm hiểu Auto Scaling, Load Balancers và các mô hình triển khai hệ thống có tính sẵn sàng cao, chịu lỗi tốt.
 
-## K?t qu?
+## Kết quả
 
-Hi?u ???c c?c l?a ch?n l?u tr?/database v? c?ch k?t h?p b?o m?t, m? r?ng, c?n b?ng t?i trong ki?n tr?c AWS.
+Hiểu được cách lựa chọn storage/database và cách kết hợp security, scaling, load balancing trong kiến trúc AWS.

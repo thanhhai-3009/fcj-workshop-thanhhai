@@ -1,33 +1,33 @@
 ---
-title: "Nh?t k? tu?n 5"
+title: "Nhật ký tuần 5"
 date: 2024-01-01
 weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
 ---
 
-# Tu?n 5: CI/CD, Security Hub, k?t n?i VPC v? ??nh h??ng d? ?n
+# Tuần 5: CI/CD, Security Hub, VPC connectivity và lập kế hoạch dự án
 
-| Th?ng tin | Chi ti?t |
+| Thông tin | Chi tiết |
 | --- | --- |
-| Sinh vi?n | Tr?n Thanh H?i - 2280600824 - 22DTHC5 |
-| Th?i gian | 01/06/2026 ??n 07/06/2026 |
-| ??n v? th?c t?p | C?ng ty TNHH Amazon Web Services Vi?t Nam |
+| Sinh viên | Trần Thanh Hải - 2280600824 - 22DTHC5 |
+| Thời gian | 01/06/2026 đến 07/06/2026 |
+| Đơn vị thực tập | Công ty TNHH Amazon Web Services Việt Nam |
 
-## M?c ti?u
+## Mục tiêu
 
-- Ti?p t?c l? tr?nh h?c t?p/th?c t?p theo k? ho?ch ti?n ?? t?ng tu?n.
-- Th?c h?nh c?c d?ch v? AWS v? li?n k?t k?t qu? h?c t?p v?i d? ?n tri?n khai VibeMatch.
+- Tiếp tục lộ trình học tập/thực tập theo kế hoạch tiến độ từng tuần.
+- Thực hành các dịch vụ AWS và liên kết kết quả học tập với dự án triển khai VibeMatch.
 
-## N?i dung ?? th?c hi?n
+## Nội dung đã thực hiện
 
-- T?m hi?u v? th?c h?nh CI/CD tr?n AWS b?ng Amazon ECS, t? ??ng h?a build, test v? deploy ?ng d?ng container.
-- Nghi?n c?u AWS Security Hub ?? t?p trung qu?n l?, gi?m s?t v? ??nh gi? v?n ?? b?o m?t t?i kho?n AWS.
-- Th?c h?nh VPC Peering ?? k?t n?i nhi?u Amazon VPC an to?n v? hi?u qu?.
-- T?m hi?u AWS Transit Gateway ?? k?t n?i t?p trung gi?a nhi?u VPC v? m?ng on-premises.
-- Vi?t blog v? ch? ?? x?y d?ng AIOps cho ?ng d?ng tr?n Amazon Bedrock.
-- L?p k? ho?ch th?c hi?n d? ?n th?c t?p.
+- Tìm hiểu và thực hành CI/CD trên AWS với Amazon ECS để tự động hóa build, test và deployment cho ứng dụng containerized.
+- Tìm hiểu AWS Security Hub để quản lý, giám sát và đánh giá các phát hiện bảo mật tập trung.
+- Thực hành VPC Peering để kết nối nhiều Amazon VPC một cách an toàn và hiệu quả.
+- Tìm hiểu AWS Transit Gateway cho mô hình kết nối tập trung giữa nhiều VPC và mạng on-premises.
+- Viết blog về xây dựng AIOps cho ứng dụng trên Amazon Bedrock.
+- Lập kế hoạch triển khai dự án thực tập.
 
-## K?t qu?
+## Kết quả
 
-B?t ??u chuy?n t? h?c d?ch v? ri?ng l? sang t? duy tri?n khai d? ?n th?c t? v? l?p k? ho?ch cho VibeMatch.
+Chuyển từ việc học từng dịch vụ riêng lẻ sang tư duy triển khai dự án thực tế và lập kế hoạch cho VibeMatch.

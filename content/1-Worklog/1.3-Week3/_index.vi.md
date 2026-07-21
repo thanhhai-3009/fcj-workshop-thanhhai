@@ -1,31 +1,31 @@
 ---
-title: "Nh?t k? tu?n 3"
+title: "Nhật ký tuần 3"
 date: 2024-01-01
 weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
 ---
 
-# Tu?n 3: Monitoring, deployment platform, DNS/CDN v? m? h?nh cloud c? b?n
+# Tuần 3: Monitoring, deployment platform, DNS/CDN và kiến trúc cloud cơ bản
 
-| Th?ng tin | Chi ti?t |
+| Thông tin | Chi tiết |
 | --- | --- |
-| Sinh vi?n | Tr?n Thanh H?i - 2280600824 - 22DTHC5 |
-| Th?i gian | 18/05/2026 ??n 24/05/2026 |
-| ??n v? th?c t?p | C?ng ty TNHH Amazon Web Services Vi?t Nam |
+| Sinh viên | Trần Thanh Hải - 2280600824 - 22DTHC5 |
+| Thời gian | 18/05/2026 đến 24/05/2026 |
+| Đơn vị thực tập | Công ty TNHH Amazon Web Services Việt Nam |
 
-## M?c ti?u
+## Mục tiêu
 
-- Ti?p t?c l? tr?nh h?c t?p/th?c t?p theo k? ho?ch ti?n ?? t?ng tu?n.
-- Th?c h?nh c?c d?ch v? AWS v? li?n k?t k?t qu? h?c t?p v?i d? ?n tri?n khai VibeMatch.
+- Tiếp tục lộ trình học tập/thực tập theo kế hoạch tiến độ từng tuần.
+- Thực hành các dịch vụ AWS và liên kết kết quả học tập với dự án triển khai VibeMatch.
 
-## N?i dung ?? th?c hi?n
+## Nội dung đã thực hiện
 
-- T?m hi?u Amazon CloudWatch v? CloudTrail ?? theo d?i hi?u n?ng, ghi log v? thi?t l?p c?nh b?o t?i nguy?n.
-- Nghi?n c?u v? th?c h?nh AWS Elastic Beanstalk ?? deploy v? qu?n l? ?ng d?ng tr?n cloud.
-- T?m hi?u Amazon Route 53 v? CloudFront ?? c?u h?nh domain, routing v? t?i ?u t?c ?? truy c?p.
-- Th?c h?nh t?ng h?p c?c d?ch v? AWS ?? h?c ?? x?y d?ng m? h?nh cloud c? b?n, t?i ?u b?o m?t, kh? n?ng m? r?ng v? qu?n l? t?i nguy?n.
+- Tìm hiểu Amazon CloudWatch và CloudTrail để theo dõi hiệu năng, ghi log và thiết lập cảnh báo tài nguyên.
+- Thực hành AWS Elastic Beanstalk để hiểu cách deploy và quản lý ứng dụng trên cloud.
+- Tìm hiểu Amazon Route 53 và CloudFront để cấu hình domain, routing và tối ưu hiệu năng truy cập.
+- Kết hợp các dịch vụ AWS đã học thành một mô hình hệ thống cloud cơ bản, có xem xét yếu tố bảo mật, khả năng mở rộng và quản lý tài nguyên.
 
-## K?t qu?
+## Kết quả
 
-C? c?i nh?n t?ng h?p h?n v? v?n h?nh h? th?ng cloud, t? deploy ??n monitoring, DNS v? t?i ?u truy c?p.
+Có góc nhìn đầy đủ hơn về vận hành cloud, từ triển khai đến monitoring, DNS và tối ưu truy cập.

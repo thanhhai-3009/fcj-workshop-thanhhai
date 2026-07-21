@@ -1,32 +1,32 @@
 ---
-title: "Nh?t k? tu?n 4"
+title: "Nhật ký tuần 4"
 date: 2024-01-01
 weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
 
-# Tu?n 4: Serverless, messaging, container v? meet-up l?n 1
+# Tuần 4: Serverless, messaging, containers và meet-up đầu tiên
 
-| Th?ng tin | Chi ti?t |
+| Thông tin | Chi tiết |
 | --- | --- |
-| Sinh vi?n | Tr?n Thanh H?i - 2280600824 - 22DTHC5 |
-| Th?i gian | 25/05/2026 ??n 31/05/2026 |
-| ??n v? th?c t?p | C?ng ty TNHH Amazon Web Services Vi?t Nam |
+| Sinh viên | Trần Thanh Hải - 2280600824 - 22DTHC5 |
+| Thời gian | 25/05/2026 đến 31/05/2026 |
+| Đơn vị thực tập | Công ty TNHH Amazon Web Services Việt Nam |
 
-## M?c ti?u
+## Mục tiêu
 
-- Ti?p t?c l? tr?nh h?c t?p/th?c t?p theo k? ho?ch ti?n ?? t?ng tu?n.
-- Th?c h?nh c?c d?ch v? AWS v? li?n k?t k?t qu? h?c t?p v?i d? ?n tri?n khai VibeMatch.
+- Tiếp tục lộ trình học tập/thực tập theo kế hoạch tiến độ từng tuần.
+- Thực hành các dịch vụ AWS và liên kết kết quả học tập với dự án triển khai VibeMatch.
 
-## N?i dung ?? th?c hi?n
+## Nội dung đã thực hiện
 
-- T?m hi?u AWS Lambda v? API Gateway, m? h?nh x? l? serverless, t?i ?u chi ph? v? tri?n khai API tr?n cloud.
-- Th?c h?nh Amazon SNS v? Amazon SQS ?? x?y d?ng giao ti?p b?t ??ng b?, x? l? h?ng ??i v? g?i th?ng b?o t? ??ng.
-- Nghi?n c?u Amazon ECS, ECR v? kh?i ni?m Docker ?? hi?u quy tr?nh ??ng g?i v? tri?n khai ?ng d?ng b?ng container.
-- T?ng h?p ki?n th?c compute, storage, database, networking v? monitoring ?? x?y d?ng m? h?nh cloud ho?n ch?nh h?n.
-- Tham gia event meet-up l?n 1.
+- Tìm hiểu AWS Lambda và API Gateway, bao gồm xử lý serverless, tối ưu chi phí và triển khai cloud API.
+- Thực hành Amazon SNS và Amazon SQS cho giao tiếp bất đồng bộ giữa các dịch vụ, xử lý hàng đợi và quy trình thông báo tự động.
+- Tìm hiểu Amazon ECS, ECR và các khái niệm Docker để hiểu cách đóng gói container và triển khai ứng dụng.
+- Tổng hợp kiến thức compute, storage, database, networking và monitoring thành một mô hình ứng dụng cloud hoàn chỉnh hơn.
+- Tham gia sự kiện meet-up đầu tiên.
 
-## K?t qu?
+## Kết quả
 
-N?m ???c c?c h??ng tri?n khai serverless/container v? c?ch d?ng messaging ?? t?ch r?i c?c th?nh ph?n h? th?ng.
+Hiểu rõ hơn các lựa chọn triển khai serverless/container và cách messaging services giúp tách rời các thành phần trong hệ thống.

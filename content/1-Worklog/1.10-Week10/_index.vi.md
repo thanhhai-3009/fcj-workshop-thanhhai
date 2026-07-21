@@ -1,31 +1,31 @@
 ---
-title: "Nh?t k? tu?n 10"
+title: "Nhật ký tuần 10"
 date: 2024-01-01
 weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
 
-# Tu?n 10: Ho?n thi?n backend v? tri?n khai l?n AWS
+# Tuần 10: Hoàn thiện backend và triển khai lên AWS
 
-| Th?ng tin | Chi ti?t |
+| Thông tin | Chi tiết |
 | --- | --- |
-| Sinh vi?n | Tr?n Thanh H?i - 2280600824 - 22DTHC5 |
-| Th?i gian | 06/07/2026 ??n 12/07/2026 |
-| ??n v? th?c t?p | C?ng ty TNHH Amazon Web Services Vi?t Nam |
+| Sinh viên | Trần Thanh Hải - 2280600824 - 22DTHC5 |
+| Thời gian | 06/07/2026 đến 12/07/2026 |
+| Đơn vị thực tập | Công ty TNHH Amazon Web Services Việt Nam |
 
-## M?c ti?u
+## Mục tiêu
 
-- Ti?p t?c l? tr?nh h?c t?p/th?c t?p theo k? ho?ch ti?n ?? t?ng tu?n.
-- Th?c h?nh c?c d?ch v? AWS v? li?n k?t k?t qu? h?c t?p v?i d? ?n tri?n khai VibeMatch.
+- Tiếp tục lộ trình học tập/thực tập theo kế hoạch tiến độ từng tuần.
+- Thực hành các dịch vụ AWS và liên kết kết quả học tập với dự án triển khai VibeMatch.
 
-## N?i dung ?? th?c hi?n
+## Nội dung đã thực hiện
 
-- Ho?n thi?n backend d? ?n VibeMatch v? ??ng g?i b?ng Docker.
-- Tri?n khai backend l?n EC2 trong Auto Scaling Group ?? c? kh? n?ng m? r?ng.
-- Ph?n ph?i traffic backend qua Application Load Balancer.
-- L?u tr? d? li?u tr?n Amazon DocumentDB trong private subnet, ??m b?o k?t n?i ?n ??nh v? b?o m?t.
+- Hoàn thiện backend VibeMatch và đóng gói bằng Docker.
+- Triển khai backend lên EC2 instances trong Auto Scaling Group để hỗ trợ khả năng mở rộng.
+- Phân phối traffic backend thông qua Application Load Balancer.
+- Lưu dữ liệu ứng dụng trong Amazon DocumentDB đặt trong private subnets, đảm bảo kết nối backend ổn định và an toàn.
 
-## K?t qu?
+## Kết quả
 
-Backend VibeMatch ?? c? m? h?nh tri?n khai production-like v?i Docker, EC2 Auto Scaling, ALB v? DocumentDB.
+Backend VibeMatch đạt mô hình triển khai gần production với Docker, EC2 Auto Scaling, ALB và DocumentDB.

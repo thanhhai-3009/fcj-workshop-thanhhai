@@ -1,31 +1,31 @@
 ---
-title: "Nh?t k? tu?n 11"
+title: "Nhật ký tuần 11"
 date: 2024-01-01
 weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-# Tu?n 11: Ho?n thi?n frontend, domain, HTTPS, WAF v? API integration
+# Tuần 11: Hoàn thiện frontend, domain, HTTPS, WAF và tích hợp API
 
-| Th?ng tin | Chi ti?t |
+| Thông tin | Chi tiết |
 | --- | --- |
-| Sinh vi?n | Tr?n Thanh H?i - 2280600824 - 22DTHC5 |
-| Th?i gian | 13/07/2026 ??n 19/07/2026 |
-| ??n v? th?c t?p | C?ng ty TNHH Amazon Web Services Vi?t Nam |
+| Sinh viên | Trần Thanh Hải - 2280600824 - 22DTHC5 |
+| Thời gian | 13/07/2026 đến 19/07/2026 |
+| Đơn vị thực tập | Công ty TNHH Amazon Web Services Việt Nam |
 
-## M?c ti?u
+## Mục tiêu
 
-- Ti?p t?c l? tr?nh h?c t?p/th?c t?p theo k? ho?ch ti?n ?? t?ng tu?n.
-- Th?c h?nh c?c d?ch v? AWS v? li?n k?t k?t qu? h?c t?p v?i d? ?n tri?n khai VibeMatch.
+- Tiếp tục lộ trình học tập/thực tập theo kế hoạch tiến độ từng tuần.
+- Thực hành các dịch vụ AWS và liên kết kết quả học tập với dự án triển khai VibeMatch.
 
-## N?i dung ?? th?c hi?n
+## Nội dung đã thực hiện
 
-- Ho?n thi?n frontend d? ?n v? tri?n khai l?n AWS Amplify v?i domain ri?ng `vibematch.cloud`.
-- C?u h?nh HTTPS, Route 53 DNS v? AWS WAF ?? b?o v? truy c?p frontend.
-- K?t n?i REST API qua API Gateway ??n backend production.
-- C?u h?nh realtime socket qua socket domain ri?ng ?? ?ng d?ng v?n h?nh ?n ??nh v?i backend ?? tri?n khai.
+- Hoàn thiện frontend và triển khai lên AWS Amplify với custom domain `vibematch.cloud`.
+- Cấu hình HTTPS, Route 53 DNS và AWS WAF để bảo vệ lớp truy cập frontend.
+- Tích hợp REST API thông qua API Gateway đến production backend.
+- Cấu hình realtime socket communication qua một socket domain riêng để ứng dụng hoạt động ổn định với backend đã deploy.
 
-## K?t qu?
+## Kết quả
 
-?ng d?ng VibeMatch ?? k?t n?i frontend, backend, database, API Gateway, domain, HTTPS v? WAF th?nh m?t m?i tr??ng cloud ho?t ??ng.
+VibeMatch đã kết nối frontend, backend, database, API Gateway, domain, HTTPS và WAF thành một môi trường cloud hoạt động.

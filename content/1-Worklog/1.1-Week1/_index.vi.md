@@ -1,31 +1,31 @@
 ---
-title: "Nh?t k? tu?n 1"
+title: "Nhật ký tuần 1"
 date: 2024-01-01
 weight: 1
 chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
-# Tu?n 1: T?m hi?u n?n t?ng AWS, IAM, VPC v? EC2
+# Tuần 1: Nền tảng AWS, IAM, VPC và EC2
 
-| Th?ng tin | Chi ti?t |
+| Thông tin | Chi tiết |
 | --- | --- |
-| Sinh vi?n | Tr?n Thanh H?i - 2280600824 - 22DTHC5 |
-| Th?i gian | 05/05/2026 ??n 10/05/2026 |
-| ??n v? th?c t?p | C?ng ty TNHH Amazon Web Services Vi?t Nam |
+| Sinh viên | Trần Thanh Hải - 2280600824 - 22DTHC5 |
+| Thời gian | 05/05/2026 đến 10/05/2026 |
+| Đơn vị thực tập | Công ty TNHH Amazon Web Services Việt Nam |
 
-## M?c ti?u
+## Mục tiêu
 
-- Ti?p t?c l? tr?nh h?c t?p/th?c t?p theo k? ho?ch ti?n ?? t?ng tu?n.
-- Th?c h?nh c?c d?ch v? AWS v? li?n k?t k?t qu? h?c t?p v?i d? ?n tri?n khai VibeMatch.
+- Tiếp tục lộ trình học tập/thực tập theo kế hoạch tiến độ từng tuần.
+- Thực hành các dịch vụ AWS và liên kết kết quả học tập với dự án triển khai VibeMatch.
 
-## N?i dung ?? th?c hi?n
+## Nội dung đã thực hiện
 
-- T?m hi?u t?ng quan AWS Free Tier 2025, c?ch t?o v? qu?n l? t?i kho?n AWS, Free Plan/Paid Plan v? chi?n l??c s? d?ng 200 USD credit hi?u qu?.
-- Nghi?n c?u AWS IAM ?? qu?n l? ng??i d?ng, ph?n quy?n b?ng IAM User, Group, Policy v? Role theo nguy?n t?c least privilege.
-- T?m hi?u Amazon VPC v? AWS Site-to-Site VPN, g?m subnet, route table, internet gateway, NAT gateway, security group v? k?t n?i m?ng an to?n.
-- Th?c h?nh Amazon EC2: t?o m?y ch? ?o Windows/Linux, c?u h?nh VPC v? Security Group, k?t n?i instance v? tri?n khai ?ng d?ng c? b?n.
+- Tìm hiểu AWS Free Tier 2025, tạo và quản lý tài khoản AWS, phân biệt Free Plan/Paid Plan, đồng thời xây dựng chiến lược sử dụng khoản credit 200 USD hiệu quả.
+- Tìm hiểu AWS IAM để quản lý người dùng và kiểm soát truy cập bằng IAM Users, Groups, Policies và Roles theo nguyên tắc least privilege.
+- Nghiên cứu Amazon VPC và AWS Site-to-Site VPN, bao gồm subnets, route tables, internet gateways, NAT gateways, security groups và kết nối mạng an toàn.
+- Thực hành Amazon EC2 bằng cách tạo máy chủ ảo Windows/Linux, cấu hình VPC và Security Groups, kết nối vào instances và triển khai một ứng dụng cơ bản trên AWS.
 
-## K?t qu?
+## Kết quả
 
-N?m ???c n?n t?ng t?i kho?n AWS, ph?n quy?n IAM, m? h?nh network c? b?n v? c?ch v?n h?nh EC2 ? m?c nh?p m?n.
+Xây dựng được nền tảng về vận hành tài khoản AWS, thiết kế quyền IAM, networking cloud cơ bản và thao tác EC2 ở mức nhập môn.

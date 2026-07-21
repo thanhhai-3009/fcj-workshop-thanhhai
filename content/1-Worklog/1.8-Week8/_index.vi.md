@@ -1,32 +1,32 @@
 ---
-title: "Nh?t k? tu?n 8"
+title: "Nhật ký tuần 8"
 date: 2024-01-01
 weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
 ---
 
-# Tu?n 8: Cost visualization, Data Lake, CloudWatch Workshop v? th? nghi?m backend
+# Tuần 8: Cost visualization, Data Lake, CloudWatch Workshop và thử nghiệm backend
 
-| Th?ng tin | Chi ti?t |
+| Thông tin | Chi tiết |
 | --- | --- |
-| Sinh vi?n | Tr?n Thanh H?i - 2280600824 - 22DTHC5 |
-| Th?i gian | 22/06/2026 ??n 28/06/2026 |
-| ??n v? th?c t?p | C?ng ty TNHH Amazon Web Services Vi?t Nam |
+| Sinh viên | Trần Thanh Hải - 2280600824 - 22DTHC5 |
+| Thời gian | 22/06/2026 đến 28/06/2026 |
+| Đơn vị thực tập | Công ty TNHH Amazon Web Services Việt Nam |
 
-## M?c ti?u
+## Mục tiêu
 
-- Ti?p t?c l? tr?nh h?c t?p/th?c t?p theo k? ho?ch ti?n ?? t?ng tu?n.
-- Th?c h?nh c?c d?ch v? AWS v? li?n k?t k?t qu? h?c t?p v?i d? ?n tri?n khai VibeMatch.
+- Tiếp tục lộ trình học tập/thực tập theo kế hoạch tiến độ từng tuần.
+- Thực hành các dịch vụ AWS và liên kết kết quả học tập với dự án triển khai VibeMatch.
 
-## N?i dung ?? th?c hi?n
+## Nội dung đã thực hiện
 
-- T?m hi?u AWS Cost Visualization, Cost Explorer v? c?ng c? theo d?i ng?n s?ch ?? t?i ?u t?i nguy?n cloud.
-- Nghi?n c?u ki?n tr?c Data Lake tr?n AWS cho thu th?p, l?u tr?, x? l? v? ph?n t?ch d? li?u l?n.
-- Th?c h?nh AWS CloudWatch Workshop ?? c?u h?nh monitoring, metric, log v? alarm.
-- T?m hi?u AWS CloudFormation v? Infrastructure as Code ?? t? ??ng h?a tri?n khai h? t?ng.
-- Th? nghi?m ??a backend l?n EC2 b?ng Docker image tr?n cloud public v? k?t n?i database DocumentDB tr?n AWS.
+- Tìm hiểu AWS Cost Visualization, Cost Explorer và budgeting tools để tối ưu chi phí tài nguyên cloud.
+- Tìm hiểu kiến trúc Data Lake trên AWS để thu thập, lưu trữ, xử lý và phân tích dữ liệu lớn.
+- Thực hành AWS CloudWatch Workshop để cấu hình monitoring, metrics, logs và alarms.
+- Tìm hiểu AWS CloudFormation và Infrastructure as Code để tự động hóa triển khai hạ tầng.
+- Thử nghiệm deploy backend lên EC2 bằng Docker image trên public cloud và kết nối với Amazon DocumentDB.
 
-## K?t qu?
+## Kết quả
 
-B?t ??u ki?m ch?ng ki?n tr?c VibeMatch b?ng tri?n khai backend th? nghi?m v? k?t n?i database tr?n AWS.
+Bắt đầu kiểm chứng kiến trúc VibeMatch thông qua thử nghiệm triển khai backend và kết nối database AWS.

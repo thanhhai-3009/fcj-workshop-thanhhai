@@ -1,28 +1,28 @@
 ---
-title: "Nh?t k? tu?n 12"
+title: "Nhật ký tuần 12"
 date: 2024-01-01
 weight: 12
 chapter: false
 pre: " <b> 1.12. </b> "
 ---
 
-# Tu?n 12: N?i dung ch?a ???c ghi nh?n
+# Tuần 12: Chưa ghi nhận nội dung
 
-| Th?ng tin | Chi ti?t |
+| Thông tin | Chi tiết |
 | --- | --- |
-| Sinh vi?n | Tr?n Thanh H?i - 2280600824 - 22DTHC5 |
-| Th?i gian | Ch?a c?p nh?t trong phi?u b?o c?o ti?n ?? |
-| ??n v? th?c t?p | C?ng ty TNHH Amazon Web Services Vi?t Nam |
+| Sinh viên | Trần Thanh Hải - 2280600824 - 22DTHC5 |
+| Thời gian | Chưa cập nhật trong phiếu báo cáo tiến độ đã nộp |
+| Đơn vị thực tập | Công ty TNHH Amazon Web Services Việt Nam |
 
-## M?c ti?u
+## Mục tiêu
 
-- Ti?p t?c l? tr?nh h?c t?p/th?c t?p theo k? ho?ch ti?n ?? t?ng tu?n.
-- Th?c h?nh c?c d?ch v? AWS v? li?n k?t k?t qu? h?c t?p v?i d? ?n tri?n khai VibeMatch.
+- Tiếp tục lộ trình học tập/thực tập theo kế hoạch tiến độ từng tuần.
+- Thực hành các dịch vụ AWS và liên kết kết quả học tập với dự án triển khai VibeMatch.
 
-## N?i dung ?? th?c hi?n
+## Nội dung đã thực hiện
 
-- Phi?u b?o c?o ti?n ?? hi?n ch?a ghi n?i dung cho tu?n 12.
+- Phiếu báo cáo tiến độ đã nộp chưa có nội dung cho tuần 12.
 
-## K?t qu?
+## Kết quả
 
-S? c?p nh?t khi c? n?i dung ti?n ?? tu?n 12 ch?nh th?c.
+Phần này có thể được cập nhật khi có tiến độ chính thức của tuần 12.

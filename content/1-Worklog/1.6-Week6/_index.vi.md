@@ -1,33 +1,33 @@
 ---
-title: "Nh?t k? tu?n 6"
+title: "Nhật ký tuần 6"
 date: 2024-01-01
 weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
 
-# Tu?n 6: T?i ?u EC2, CodePipeline, Storage Gateway, FSx v? ki?n tr?c d? ?n
+# Tuần 6: Tối ưu EC2, CodePipeline, Storage Gateway, FSx và kiến trúc dự án
 
-| Th?ng tin | Chi ti?t |
+| Thông tin | Chi tiết |
 | --- | --- |
-| Sinh vi?n | Tr?n Thanh H?i - 2280600824 - 22DTHC5 |
-| Th?i gian | 08/06/2026 ??n 14/06/2026 |
-| ??n v? th?c t?p | C?ng ty TNHH Amazon Web Services Vi?t Nam |
+| Sinh viên | Trần Thanh Hải - 2280600824 - 22DTHC5 |
+| Thời gian | 08/06/2026 đến 14/06/2026 |
+| Đơn vị thực tập | Công ty TNHH Amazon Web Services Việt Nam |
 
-## M?c ti?u
+## Mục tiêu
 
-- Ti?p t?c l? tr?nh h?c t?p/th?c t?p theo k? ho?ch ti?n ?? t?ng tu?n.
-- Th?c h?nh c?c d?ch v? AWS v? li?n k?t k?t qu? h?c t?p v?i d? ?n tri?n khai VibeMatch.
+- Tiếp tục lộ trình học tập/thực tập theo kế hoạch tiến độ từng tuần.
+- Thực hành các dịch vụ AWS và liên kết kết quả học tập với dự án triển khai VibeMatch.
 
-## N?i dung ?? th?c hi?n
+## Nội dung đã thực hiện
 
-- T?m hi?u t?i ?u chi ph? EC2 b?ng AWS Lambda, x?y d?ng h?m t? ??ng theo d?i tr?ng th?i instance v? b?t/t?t m?y ch?.
-- Nghi?n c?u tri?n khai ?ng d?ng l?n EC2 b?ng AWS CodePipeline theo m? h?nh CI/CD.
-- T?m hi?u AWS Storage Gateway v?i File Storage Gateway ?? k?t n?i l?u tr? on-premises v?i AWS Cloud.
-- Nghi?n c?u Amazon FSx for Windows File Server cho h? th?ng file server t??ng th?ch Windows.
-- Tham gia event meet-up l?n 2.
-- V? s? ?? ki?n tr?c d?ch v? AWS cho d? ?n.
+- Tìm hiểu tối ưu chi phí EC2 bằng AWS Lambda thông qua thiết kế automation để theo dõi trạng thái instance và thực hiện start/stop.
+- Tìm hiểu triển khai ứng dụng trên EC2 với AWS CodePipeline theo mô hình CI/CD.
+- Tìm hiểu AWS Storage Gateway với File Storage Gateway để kết nối storage on-premises lên AWS Cloud.
+- Tìm hiểu Amazon FSx for Windows File Server cho nhu cầu chia sẻ file tương thích Windows và quản lý lưu trữ.
+- Tham gia sự kiện meet-up thứ hai.
+- Thiết kế sơ đồ kiến trúc dịch vụ AWS cho dự án.
 
-## K?t qu?
+## Kết quả
 
-Ho?n thi?n ??nh h??ng ki?n tr?c ban ??u cho d? ?n v? hi?u r? h?n v? t?i ?u v?n h?nh/t?i ?u chi ph?.
+Hoàn thành định hướng kiến trúc ban đầu cho dự án và hiểu sâu hơn về vận hành, tối ưu chi phí.

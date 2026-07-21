@@ -1,31 +1,31 @@
 ---
-title: "Nh?t k? tu?n 7"
+title: "Nhật ký tuần 7"
 date: 2024-01-01
 weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
 
-# Tu?n 7: Permission Boundary, Systems Manager, sizing EC2 v? m? h?a d? li?u
+# Tuần 7: Permission Boundary, Systems Manager, EC2 sizing và mã hóa dữ liệu
 
-| Th?ng tin | Chi ti?t |
+| Thông tin | Chi tiết |
 | --- | --- |
-| Sinh vi?n | Tr?n Thanh H?i - 2280600824 - 22DTHC5 |
-| Th?i gian | 15/06/2026 ??n 21/06/2026 |
-| ??n v? th?c t?p | C?ng ty TNHH Amazon Web Services Vi?t Nam |
+| Sinh viên | Trần Thanh Hải - 2280600824 - 22DTHC5 |
+| Thời gian | 15/06/2026 đến 21/06/2026 |
+| Đơn vị thực tập | Công ty TNHH Amazon Web Services Việt Nam |
 
-## M?c ti?u
+## Mục tiêu
 
-- Ti?p t?c l? tr?nh h?c t?p/th?c t?p theo k? ho?ch ti?n ?? t?ng tu?n.
-- Th?c h?nh c?c d?ch v? AWS v? li?n k?t k?t qu? h?c t?p v?i d? ?n tri?n khai VibeMatch.
+- Tiếp tục lộ trình học tập/thực tập theo kế hoạch tiến độ từng tuần.
+- Thực hành các dịch vụ AWS và liên kết kết quả học tập với dự án triển khai VibeMatch.
 
-## N?i dung ?? th?c hi?n
+## Nội dung đã thực hiện
 
-- T?m hi?u Permission Boundary trong AWS IAM ?? ki?m so?t ph?m vi quy?n t?i ?a c?a IAM User ho?c Role.
-- Nghi?n c?u AWS Systems Manager, Patch Manager v? Run Command ?? qu?n l? nhi?u EC2 instance t?p trung.
-- T?m hi?u c?ch ch?n k?ch th??c EC2 Instance theo CPU, RAM, network performance, workload v? chi ph?.
-- Nghi?n c?u Encryption at Rest tr?n AWS b?ng AWS Key Management Service (KMS).
+- Tìm hiểu Permission Boundary trong AWS IAM để kiểm soát phạm vi quyền tối đa của IAM Users hoặc Roles.
+- Tìm hiểu AWS Systems Manager, Patch Manager và Run Command để quản lý EC2 instances tập trung.
+- Tìm hiểu cách chọn kích thước EC2 instance dựa trên CPU, RAM, hiệu năng mạng, workload và tối ưu chi phí.
+- Tìm hiểu Encryption at Rest trên AWS với AWS Key Management Service (KMS).
 
-## K?t qu?
+## Kết quả
 
-C?ng c? ki?n th?c b?o m?t v? v?n h?nh EC2, ??c bi?t l? ki?m so?t quy?n, qu?n l? m?y ch? v? m? h?a d? li?u.
+Củng cố kiến thức bảo mật và vận hành EC2, đặc biệt là kiểm soát quyền, quản lý máy chủ và mã hóa dữ liệu.
