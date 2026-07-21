@@ -1,0 +1,24 @@
+---
+title: "Cleanup và tối ưu chi phí"
+date: 2024-01-01
+weight: 11
+chapter: false
+pre: " <b> 5.11. </b> "
+---
+
+Sau khi hoàn tất demo hoặc test, cần tạm dừng hoặc xóa các tài nguyên tính phí theo giờ để tránh vượt AWS credits. Các tài nguyên đáng chú ý gồm DocumentDB instances, NAT Gateway, VPC interface endpoints, EC2 instances, ALB, API Gateway và WAF.
+
+| Tài nguyên | Cách tối ưu chi phí |
+| --- | --- |
+| EC2 Auto Scaling | Set desired/min capacity về 0 khi không cần chạy backend. |
+| DocumentDB | Stop cluster khi không dùng; snapshot trước khi xóa nếu cần giữ dữ liệu. |
+| NAT Gateway | Xóa NAT Gateway sau workshop vì NAT tính phí theo giờ và data processed. |
+| VPC endpoints | Xóa interface endpoints không dùng nếu backend sẽ dừng trong thời gian dài. |
+| ALB/API Gateway/WAF | Chỉ giữ khi cần demo public; xóa khi kết thúc môi trường thực hành. |
+
+```powershell
+aws autoscaling update-auto-scaling-group --region ap-southeast-1 --auto-scaling-group-name webdating-backend-asg --min-size 0 --desired-capacity 0
+aws docdb stop-db-cluster --region ap-southeast-1 --db-cluster-identifier webdating-docdb
+```
+
+![Billing and Cost Management summary](/images/5-Workshop/5.7-5.11-frontend/workshop-frontend-16.png)
