@@ -6,22 +6,24 @@ chapter: false
 pre: " <b> 5.1. </b> "
 ---
 
-Workshop này triển khai VibeMatch, một ứng dụng web hẹn hò, trên AWS. Kiến trúc được tách thành lớp truy cập public, lớp xử lý ứng dụng và lớp database để hệ thống an toàn hơn và dễ kiểm thử hơn.
+# Giới thiệu workshop
 
-## Tổng quan kiến trúc
+Workshop này hướng dẫn triển khai ứng dụng VibeMatch lên AWS theo mô hình production-like. Backend được đóng gói bằng Docker và chạy trên EC2 private instances trong Auto Scaling Group, traffic đi qua Application Load Balancer. Database sử dụng Amazon DocumentDB trong private subnet. Frontend chạy trên AWS Amplify, truy cập backend thông qua API Gateway và domain tùy chỉnh.
 
-* Người dùng truy cập ứng dụng thông qua Route 53, AWS WAF và AWS Amplify Hosting.
+## Dịch vụ AWS sử dụng
 
-* Frontend gọi REST API backend thông qua API Gateway.
+| Dịch vụ | Vai trò trong hệ thống |
+| --- | --- |
+| Amazon VPC | Tách public subnet, private app subnet và private DB subnet trong cùng một network. |
+| Amazon EC2 Auto Scaling | Chạy backend container với desired capacity 2 và có thể mở rộng khi traffic tăng. |
+| Application Load Balancer | Nhận request HTTP/HTTPS và phân phối tới backend instances. |
+| Amazon ECR | Lưu Docker image backend để EC2 pull image khi khởi tạo. |
+| AWS Secrets Manager | Lưu DATABASE_URL và các biến nhạy cảm như Clerk/Cloudinary/MoMo. |
+| Amazon DocumentDB | Lưu dữ liệu ứng dụng, gồm 1 writer và 1 reader replica làm failover target. |
+| API Gateway HTTP API | Cung cấp endpoint HTTPS cho frontend gọi REST API backend. |
+| AWS Amplify | Build và host frontend, cấu hình biến môi trường production. |
+| Route 53 và ACM | Quản lý domain, DNS record và certificate HTTPS. |
+| AWS WAF | Bảo vệ frontend khỏi request độc hại thông qua Amplify Firewall. |
+| Amazon CloudWatch | Thu thập logs, metrics và alarms từ backend, EC2 Auto Scaling, ALB, API Gateway, DocumentDB và WAF để hỗ trợ giám sát vận hành. |
 
-* Backend chạy bằng Docker container trên EC2 instances được quản lý bởi Auto Scaling Group phía sau Application Load Balancer.
-
-* Dữ liệu ứng dụng được lưu trên Amazon DocumentDB trong private database subnets.
-
-* Secrets Manager, IAM, KMS, CloudWatch và SNS hỗ trợ bảo mật, quản trị, giám sát và vận hành.
-
-![Kiến trúc frontend, API Gateway, ALB, EC2 Auto Scaling, DocumentDB và WAF của VibeMatch](/images/5-Workshop/5.1-introduction/architecture-overview.jpg)
-
-## Kết quả cần đạt
-
-Sau khi hoàn thành workshop, môi trường VibeMatch có frontend hoạt động, lớp API, backend container, private database, custom domain, HTTPS, WAF và các bước kiểm thử cho những luồng chức năng chính.
+![Sơ đồ kiến trúc frontend, API Gateway, ALB, EC2 Auto Scaling, DocumentDB và WAF](/images/5-Workshop/5.1-introduction/architecture-overview.jpg)

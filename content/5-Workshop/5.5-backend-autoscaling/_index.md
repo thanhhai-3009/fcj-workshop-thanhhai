@@ -1,45 +1,59 @@
 ---
-title: "Deploy Docker backend with EC2 Auto Scaling"
+title: "Deploy Docker backend on EC2 Auto Scaling"
 date: 2024-01-01
 weight: 5
 chapter: false
 pre: " <b> 5.5. </b> "
 ---
 
-> Expected result: Run the backend container on two private EC2 instances, bootstrap the instances with Launch Template user data, and distribute traffic through an Application Load Balancer.
+# Deploy Docker backend on EC2 Auto Scaling
 
-## Backend deployment flow
+> Expected result: The backend container runs on 2 private EC2 instances, initializes automatically through Launch Template user data, and receives traffic through the ALB.
 
-1. Create an Amazon ECR repository for the backend image.
+## Prerequisites
 
-2. Build and push the Docker image to ECR.
+- The backend has a working Dockerfile.
+- The ECR repository has been created and the image has been pushed to ECR.
+- Secrets Manager contains the backend environment variables.
+- DocumentDB is available.
 
-3. Create an IAM role and instance profile that allow EC2 to pull from ECR, read Secrets Manager values, write CloudWatch Logs, and use SSM Session Manager.
+## Implementation Steps
 
-4. Create a Launch Template using Amazon Linux 2023, the backend security group, the IAM instance profile, and user data that starts the Docker container.
+1. Build the backend image from the backend directory.
+2. Log in to ECR and push the `webdating-backend:latest` image.
+3. Create an IAM role/profile for EC2 with permission to pull from ECR, read Secrets Manager, write CloudWatch Logs, and use SSM Session Manager.
+4. Write `user-data.sh`: install Docker, download `global-bundle.pem`, read secrets, log in to ECR, pull the image, and run the `webdating-backend` container.
+5. Configure the backend to send application logs to Amazon CloudWatch Logs through the `/webdating/backend` log group.
+6. Create a Launch Template using Amazon Linux 2023, IAM instance profile, backend security group, and user data.
+7. Create a target group on port 3000 with health check path `/api/health`.
+8. Create an Application Load Balancer in 2 public subnets.
+9. Create an Auto Scaling Group in 2 private application subnets with initial desired/min/max capacity `2/2/4`.
 
-5. Create a target group on port 3000 with health check path `/api/health`.
+### Reference Commands
 
-6. Create an internet-facing Application Load Balancer in the two public subnets.
+```bash
+docker build -t webdating-backend:latest ./backend
+aws ecr get-login-password --region $AWS_REGION | docker login --username AWS --password-stdin 055259485156.dkr.ecr.ap-southeast-1.amazonaws.com
+docker tag webdating-backend:latest 055259485156.dkr.ecr.ap-southeast-1.amazonaws.com/webdating-backend:latest
+docker push 055259485156.dkr.ecr.ap-southeast-1.amazonaws.com/webdating-backend:latest
+curl.exe "http://webdating-backend-alb-218383004.ap-southeast-1.elb.amazonaws.com/api/health"
+curl.exe "http://webdating-backend-alb-218383004.ap-southeast-1.elb.amazonaws.com/api/health/db"
+```
 
-7. Create an Auto Scaling Group in the two private app subnets with initial desired/min/max capacity `2/2/4`.
+## Completion Check
 
-## Completion checks
+- The target group has 2 healthy targets.
+- `GET /api/health` returns `{"message":"OK"}`.
+- `GET /api/health/db` returns `Database connection is healthy` and `state=connected`.
+- The Docker container `webdating-backend` runs stably without a restart loop.
+- CloudWatch Logs receives backend logs from the EC2 instances in the `/webdating/backend` log group.
 
-* The backend image exists in ECR.
+![ECR repository with latest backend image](/images/5-Workshop/5.5-backend-autoscaling/ecr-repository.png)
 
-* Two EC2 instances are running from the Launch Template.
+![Backend EC2 instance in private subnet AZ A](/images/5-Workshop/5.5-backend-autoscaling/backend-ec2-instance-a.png)
 
-* The target group shows both instances as healthy.
+![Backend EC2 instance in private subnet AZ B](/images/5-Workshop/5.5-backend-autoscaling/backend-ec2-instance-b.png)
 
-* Backend logs show that the container started and connected to DocumentDB.
+![Launch Template created for backend](/images/5-Workshop/5.5-backend-autoscaling/launch-template.png)
 
-![ECR repository containing the backend image](/images/5-Workshop/5.5-backend-autoscaling/ecr-repository.png)
-
-![Backend EC2 instance in the first private app subnet](/images/5-Workshop/5.5-backend-autoscaling/backend-ec2-instance-a.png)
-
-![Backend EC2 instance in the second private app subnet](/images/5-Workshop/5.5-backend-autoscaling/backend-ec2-instance-b.png)
-
-![Launch Template used by the backend Auto Scaling Group](/images/5-Workshop/5.5-backend-autoscaling/launch-template.png)
-
-![Backend Auto Scaling Group configuration](/images/5-Workshop/5.5-backend-autoscaling/auto-scaling-group.png)
+![Auto Scaling Group desired capacity 2](/images/5-Workshop/5.5-backend-autoscaling/auto-scaling-group.png)

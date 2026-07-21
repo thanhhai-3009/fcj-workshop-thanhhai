@@ -21,7 +21,7 @@ chapter: false
 
 &emsp; **Class:** 22DTHC5
 
-&emsp; **Internship Duration:** 05/05/2026 - 05/08/2026
+&emsp; **Internship Duration:** 05/05/2026 - 30/07/2026
 
 <img src="/images/avatar-thanh-hai.jpg" alt="Trần Thanh Hải avatar" style="width: 280px; max-width: 100%; border-radius: 8px;">
 

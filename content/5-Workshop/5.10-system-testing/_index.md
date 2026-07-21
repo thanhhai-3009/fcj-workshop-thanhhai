@@ -1,36 +1,34 @@
 ---
-title: "System testing"
+title: "Test the system"
 date: 2024-01-01
 weight: 10
 chapter: false
 pre: " <b> 5.10. </b> "
 ---
 
-> Expected result: Confirm that the frontend, REST API, backend container, and Amazon DocumentDB connection work correctly after deployment.
+# Test the system
+
+> Expected result: Confirm that the frontend, REST API, backend container, and DocumentDB work correctly after deployment.
 
 ## Prerequisites
 
-* Frontend URL, API Gateway URL, and socket domain are available.
+- The frontend URL, API Gateway URL, and socket domain are available.
+- A Clerk test account is available to obtain a bearer token.
 
-* A Clerk test account is available for bearer token testing.
-
-## Implementation steps
+## Implementation Steps
 
 1. Call the health API through API Gateway.
+2. Call the DB health API to confirm that the backend can connect to DocumentDB.
+3. Use Postman to call a protected route without a token and confirm it returns 401.
+4. Get the Clerk bearer token from a logged-in frontend session and call `/api/users/me`.
+5. Run the onboarding/profile flow to confirm DocumentDB write/read behavior.
+6. Open browser DevTools and check requests from the frontend to API Gateway and Socket.IO traffic to `socket.vibematch.cloud`.
+7. Check that the target group has 2 healthy instances.
+8. Check Amazon CloudWatch Logs to confirm that the backend writes logs to the `/webdating/backend` log group.
+9. Check CloudWatch Metrics for API Gateway, Application Load Balancer, EC2, DocumentDB, Logs, and related services.
+10. Check CloudWatch Alarms for alerts such as API Gateway 5xx, ALB target 5xx, unhealthy targets, ASG low in-service instances, and DocumentDB high CPU.
 
-2. Call the DB health API to confirm backend connectivity to DocumentDB.
-
-3. Use Postman to call a protected route without a token and confirm that it returns 401.
-
-4. Get a Clerk bearer token from the logged-in frontend and call `/api/users/me`.
-
-5. Run the onboarding and profile flows to confirm read/write operations in DocumentDB.
-
-6. Open browser DevTools and verify requests from the frontend to API Gateway and `socket.vibematch.cloud`.
-
-7. Confirm the target group has two healthy instances.
-
-### Reference commands
+### Reference Commands
 
 ```powershell
 curl.exe "https://zsc1wtu6rc.execute-api.ap-southeast-1.amazonaws.com/api/health"
@@ -38,17 +36,14 @@ curl.exe "https://zsc1wtu6rc.execute-api.ap-southeast-1.amazonaws.com/api/health
 curl.exe -H "Authorization: Bearer <clerk-token>" "https://zsc1wtu6rc.execute-api.ap-southeast-1.amazonaws.com/api/users/me"
 ```
 
-## Completion checks
+## Completion Check
 
-* `/api/health` returns 200.
-
-* `/api/health/db` returns connected status.
-
-* Protected APIs work with a valid token.
-
-* Frontend login, profile, discover, and main screens work without CORS errors.
-
-* Postman confirms that backend API and database connectivity work correctly.
+- `/api/health` returns 200.
+- `/api/health/db` returns connected.
+- Protected APIs work with a valid token.
+- The frontend supports login, profile, discover, and main screens without CORS errors.
+- Postman confirms that the backend API and DB connection work correctly.
+- CloudWatch shows the `/webdating/backend` log group, metrics for the main services, and alarms used for operational monitoring.
 
 ![VibeMatch homepage on custom domain](/images/5-Workshop/5.7-5.11-frontend/workshop-frontend-09.png)
 
@@ -63,3 +58,9 @@ curl.exe -H "Authorization: Bearer <clerk-token>" "https://zsc1wtu6rc.execute-ap
 ![VibeMatch video call test](/images/5-Workshop/5.7-5.11-frontend/workshop-frontend-14.png)
 
 ![VibeMatch profile page](/images/5-Workshop/5.7-5.11-frontend/workshop-frontend-15.png)
+
+![CloudWatch alarms for VibeMatch monitoring](/images/5-Workshop/5.10-system-testing/cloudwatch-alarms.png)
+
+![CloudWatch backend log group](/images/5-Workshop/5.10-system-testing/cloudwatch-backend-log-group.png)
+
+![CloudWatch metrics for AWS services](/images/5-Workshop/5.10-system-testing/cloudwatch-metrics.png)

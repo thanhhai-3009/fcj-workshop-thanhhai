@@ -1,45 +1,59 @@
 ---
-title: "Deploy backend Docker bằng EC2 Auto Scaling"
+title: "Deploy backend Docker lên EC2 Auto Scaling"
 date: 2024-01-01
 weight: 5
 chapter: false
 pre: " <b> 5.5. </b> "
 ---
 
-> Kết quả cần đạt: Backend container chạy trên 2 EC2 private instances, tự khởi tạo bằng Launch Template user data và được Application Load Balancer phân phối traffic.
+# Deploy backend Docker lên EC2 Auto Scaling
 
-## Quy trình deploy backend
+> Kết quả cần đạt: Backend container chạy trên 2 EC2 private instances, tự khởi tạo bằng Launch Template user data và được ALB phân phối traffic.
 
-1. Tạo Amazon ECR repository để lưu backend image.
+## Điều kiện trước khi làm
 
-2. Build và push Docker image lên ECR.
+- Backend có Dockerfile hoạt động.
+- ECR repository đã tạo và image đã push lên ECR.
+- Secrets Manager đã có các biến môi trường backend.
+- DocumentDB đã available.
 
-3. Tạo IAM role và instance profile cho EC2 có quyền pull ECR, đọc Secrets Manager, ghi CloudWatch Logs và dùng SSM Session Manager.
+## Các bước thực hiện
 
-4. Tạo Launch Template dùng Amazon Linux 2023, backend security group, IAM instance profile và user data để khởi chạy Docker container.
+1. Build backend image từ thư mục backend.
+2. Login ECR và push image `webdating-backend:latest`.
+3. Tạo IAM role/profile cho EC2 có quyền pull ECR, đọc Secrets Manager, ghi CloudWatch Logs và dùng SSM Session Manager.
+4. Viết `user-data.sh`: cài Docker, tải `global-bundle.pem`, đọc secrets, login ECR, pull image và chạy container `webdating-backend`.
+5. Cấu hình backend gửi application logs lên Amazon CloudWatch Logs thông qua log group `/webdating/backend`.
+6. Tạo Launch Template dùng Amazon Linux 2023, IAM instance profile, security group backend và user data.
+7. Tạo target group port 3000 với health check path `/api/health`.
+8. Tạo Application Load Balancer trong 2 public subnets.
+9. Tạo Auto Scaling Group trong 2 private app subnets, desired/min/max ban đầu `2/2/4`.
 
-5. Tạo target group port 3000 với health check path `/api/health`.
+### Lệnh tham khảo
 
-6. Tạo internet-facing Application Load Balancer trong 2 public subnets.
-
-7. Tạo Auto Scaling Group trong 2 private app subnets với desired/min/max ban đầu `2/2/4`.
+```bash
+docker build -t webdating-backend:latest ./backend
+aws ecr get-login-password --region $AWS_REGION | docker login --username AWS --password-stdin 055259485156.dkr.ecr.ap-southeast-1.amazonaws.com
+docker tag webdating-backend:latest 055259485156.dkr.ecr.ap-southeast-1.amazonaws.com/webdating-backend:latest
+docker push 055259485156.dkr.ecr.ap-southeast-1.amazonaws.com/webdating-backend:latest
+curl.exe "http://webdating-backend-alb-218383004.ap-southeast-1.elb.amazonaws.com/api/health"
+curl.exe "http://webdating-backend-alb-218383004.ap-southeast-1.elb.amazonaws.com/api/health/db"
+```
 
 ## Kiểm tra hoàn tất
 
-* Backend image đã có trong ECR.
+- Target group có 2 targets healthy.
+- `GET /api/health` trả `{"message":"OK"}`.
+- `GET /api/health/db` trả `Database connection is healthy` và `state=connected`.
+- Docker container `webdating-backend` chạy ổn định, không restart loop.
+- CloudWatch Logs ghi nhận log backend từ các EC2 instances trong log group `/webdating/backend`.
 
-* 2 EC2 instances đang chạy từ Launch Template.
+![ECR repository có image backend latest](/images/5-Workshop/5.5-backend-autoscaling/ecr-repository.png)
 
-* Target group hiển thị cả 2 instances healthy.
+![Backend EC2 instance trong private subnet AZ A](/images/5-Workshop/5.5-backend-autoscaling/backend-ec2-instance-a.png)
 
-* Backend logs cho thấy container đã start và kết nối được DocumentDB.
+![Backend EC2 instance trong private subnet AZ B](/images/5-Workshop/5.5-backend-autoscaling/backend-ec2-instance-b.png)
 
-![ECR repository chứa backend image](/images/5-Workshop/5.5-backend-autoscaling/ecr-repository.png)
+![Launch Template đã tạo cho backend](/images/5-Workshop/5.5-backend-autoscaling/launch-template.png)
 
-![Backend EC2 instance trong private app subnet thứ nhất](/images/5-Workshop/5.5-backend-autoscaling/backend-ec2-instance-a.png)
-
-![Backend EC2 instance trong private app subnet thứ hai](/images/5-Workshop/5.5-backend-autoscaling/backend-ec2-instance-b.png)
-
-![Launch Template dùng cho backend Auto Scaling Group](/images/5-Workshop/5.5-backend-autoscaling/launch-template.png)
-
-![Cấu hình backend Auto Scaling Group](/images/5-Workshop/5.5-backend-autoscaling/auto-scaling-group.png)
+![Auto Scaling Group desired capacity 2](/images/5-Workshop/5.5-backend-autoscaling/auto-scaling-group.png)
